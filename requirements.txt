@@ -54,7 +54,7 @@ python-dateutil==2.9.0.post0
     # via botocore
 python-dotenv==1.2.2
     # via pydantic-settings
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via otaclient-iot-logging-server
 s3transfer==0.19.1
     # via boto3
